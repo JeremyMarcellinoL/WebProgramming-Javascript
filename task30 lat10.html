@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Javascript</title>
+    </head>
+    <body>
+        <script type="text/javascript">
+            var fruits = [];
+            var i = 0;
+            var input = '';
+            while (input.toLowerCase() !== 'stop'){
+                fruits[i] = input;
+                i++;
+                input = prompt('Input name of Fruit or type "stop" to finish');
+            }
+            var output = "Fruits List: ";
+            var j = 0;
+
+            while (j < fruits.length){
+                output += fruits[j] + ", ";
+                j++;
+            }
+            console.log(output);
+        </script>
+    </body>
+</html>

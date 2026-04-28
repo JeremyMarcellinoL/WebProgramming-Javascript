@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Javascript</title>
+    </head>
+    <body>
+        <script type="text/javascript">
+            var username1 = prompt('Enter your Username');
+            var username2 = prompt('Re-enter your Username');
+            var passcode1 = prompt('Enter your passcode');
+            var passcode2 = prompt('Re-enter your passcode');
+            if (username1 != username2){
+                console.log('Incorrect Username');
+            } else if(passcode1 != passcode2){
+                console.log('Incorrect Password');
+            } else if(username1 != username2 && passcode1 != passcode2){
+                console.log('Incorrect Username/Password || APA MAUMU?!')
+            }else{
+                console.log('Login True.. Enjoyy!!');
+            }
+            
+        </script>
+    </body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Javascript</title>
+    </head>
+    <body>
+        <script type="text/javascript">
+            var counter;
+            var sum = 0;
+            counter = 0;
+            console.log('Give me a number')
+            while (counter < 10){
+                var input = prompt('Number ' + (counter + 1) + ': ');
+                sum += parseInt(input);
+                counter += 1;
+            }
+            console.log('Total = ' + sum)
+        </script>
+    </body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript & HTML Tasks Repository</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+  <style>
+    body {
+      background-color: #f8f9fa;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    
+    /* Efek hover untuk Card */
+    .task-card {
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      border: 1px solid #e9ecef;
+      border-radius: 10px;
+    }
+    
+    .task-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 15px rgba(0, 0, 0, 0.05);
+      border-color: #0d6efd;
+    }
+
+    .icon-box {
+      width: 45px;
+      height: 45px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+      margin-bottom: 12px;
+    }
+    
+    /* Memotong teks judul jika terlalu panjang */
+    .card-title {
+      font-size: 0.95rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container py-5">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold text-primary mb-2">
+        <i class="bi bi-folder-fill me-2"></i>Scripts & Tasks Repository
+      </h2>
+      <p class="text-muted">Kumpulan file latihan Script dan Task.</p>
+    </div>
+
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 row-cols-xl-5 g-3">
+
+      <div class="col"><div class="card task-card h-100 p-3"><div class="card-body p-0"><div class="icon-box bg-primary bg-opacity-10 text-primary"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="script1trial">Task 02 Alert di file HTML</h6><a href="script1trial.html" class="btn btn-sm btn-outline-primary w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      <div class="col"><div class="card task-card h-100 p-3"><div class="card-body p-0"><div class="icon-box bg-primary bg-opacity-10 text-primary"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="script1lagi">Task 03 Alert di file JS</h6><a href="script1lagi.html" class="btn btn-sm btn-outline-primary w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      <div class="col"><div class="card task-card h-100 p-3"><div class="card-body p-0"><div class="icon-box bg-primary bg-opacity-10 text-primary"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="script2">Task 10 Console.log()</h6><a href="script2.html" class="btn btn-sm btn-outline-primary w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      <div class="col"><div class="card task-card h-100 p-3"><div class="card-body p-0"><div class="icon-box bg-primary bg-opacity-10 text-primary"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="script3">Task 11 confirm()</h6><a href="script3.html" class="btn btn-sm btn-outline-primary w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      <div class="col"><div class="card task-card h-100 p-3"><div class="card-body p-0"><div class="icon-box bg-primary bg-opacity-10 text-primary"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="script4">Task 11 confirm()</h6><a href="script4.html" class="btn btn-sm btn-outline-primary w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      <div class="col"><div class="card task-card h-100 p-3"><div class="card-body p-0"><div class="icon-box bg-primary bg-opacity-10 text-primary"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="script5">Task 11 confirm()</h6><a href="script5.html" class="btn btn-sm btn-outline-primary w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      
+      <div class="col"><div class="card task-card h-100 p-3"><div class="card-body p-0"><div class="icon-box bg-primary bg-opacity-10 text-primary"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="script6">Task 12 prompt()</h6><a href="script6.html" class="btn btn-sm btn-outline-primary w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      <div class="col"><div class="card task-card h-100 p-3"><div class="card-body p-0"><div class="icon-box bg-primary bg-opacity-10 text-primary"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="script7">Task 13 Kondisional If</h6><a href="script7.html" class="btn btn-sm btn-outline-primary w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      
+      <div class="col"><div class="card task-card h-100 p-3 border-danger"><div class="card-body p-0"><div class="icon-box bg-danger bg-opacity-10 text-danger"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="script8-lat1">Task 14 Kondisional Case Study</h6><a href="script8-lat1.html" class="btn btn-sm btn-outline-danger w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      
+      <div class="col"><div class="card task-card h-100 p-3"><div class="card-body p-0"><div class="icon-box bg-primary bg-opacity-10 text-primary"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="script9">Task 15 Ternary If</h6><a href="script9.html" class="btn btn-sm btn-outline-primary w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      <div class="col"><div class="card task-card h-100 p-3"><div class="card-body p-0"><div class="icon-box bg-primary bg-opacity-10 text-primary"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="script10 while loop">Task 16 While Loop</h6><a href="script10 while loop.html" class="btn btn-sm btn-outline-primary w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      
+      <div class="col"><div class="card task-card h-100 p-3 border-danger"><div class="card-body p-0"><div class="icon-box bg-danger bg-opacity-10 text-danger"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="script11 lat2">Task 17 While  Case Study 1</h6><a href="script11 lat2.html" class="btn btn-sm btn-outline-danger w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      <div class="col"><div class="card task-card h-100 p-3 border-danger"><div class="card-body p-0"><div class="icon-box bg-danger bg-opacity-10 text-danger"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="script12 lat3">Task 18 While  Case Study 2</h6><a href="script12 lat3.html" class="btn btn-sm btn-outline-danger w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      
+      <div class="col"><div class="card task-card h-100 p-3"><div class="card-body p-0"><div class="icon-box bg-primary bg-opacity-10 text-primary"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="script13">Task 19 For Loop</h6><a href="script13.html" class="btn btn-sm btn-outline-primary w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      
+      <div class="col"><div class="card task-card h-100 p-3 border-danger"><div class="card-body p-0"><div class="icon-box bg-danger bg-opacity-10 text-danger"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="task20 lat4">Task 20 For Loop Case Study 1</h6><a href="task20 lat4.html" class="btn btn-sm btn-outline-danger w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      <div class="col"><div class="card task-card h-100 p-3 border-danger"><div class="card-body p-0"><div class="icon-box bg-danger bg-opacity-10 text-danger"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="task21 lat5">Task 21 For Loop  Case Study 2</h6><a href="task21 lat5.html" class="btn btn-sm btn-outline-danger w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      
+      <div class="col"><div class="card task-card h-100 p-3"><div class="card-body p-0"><div class="icon-box bg-primary bg-opacity-10 text-primary"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="task22">Task 22 Random</h6><a href="task22.html" class="btn btn-sm btn-outline-primary w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      <div class="col"><div class="card task-card h-100 p-3"><div class="card-body p-0"><div class="icon-box bg-primary bg-opacity-10 text-primary"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="task22 lagi">Task 22 Random</h6><a href="task22 lagi.html" class="btn btn-sm btn-outline-primary w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      
+      <div class="col"><div class="card task-card h-100 p-3 border-danger"><div class="card-body p-0"><div class="icon-box bg-danger bg-opacity-10 text-danger"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="task23 lat6">Task 23 Random Case Study 1</h6><a href="task23 lat6.html" class="btn btn-sm btn-outline-danger w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      <div class="col"><div class="card task-card h-100 p-3 border-danger"><div class="card-body p-0"><div class="icon-box bg-danger bg-opacity-10 text-danger"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="task24 lat7">Task 24 Random Case Study 2</h6><a href="task24 lat7.html" class="btn btn-sm btn-outline-danger w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      
+      <div class="col"><div class="card task-card h-100 p-3"><div class="card-body p-0"><div class="icon-box bg-primary bg-opacity-10 text-primary"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="task25">Task 25 Function</h6><a href="task25.html" class="btn btn-sm btn-outline-primary w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      <div class="col"><div class="card task-card h-100 p-3"><div class="card-body p-0"><div class="icon-box bg-primary bg-opacity-10 text-primary"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="task25 give_me_five">Task 25 Function</h6><a href="task25 give_me_five.html" class="btn btn-sm btn-outline-primary w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      
+      <div class="col"><div class="card task-card h-100 p-3 border-danger"><div class="card-body p-0"><div class="icon-box bg-danger bg-opacity-10 text-danger"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="task26 lat8">Task 26 Function Case Study 1</h6><a href="task26 lat8.html" class="btn btn-sm btn-outline-danger w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      
+      <div class="col"><div class="card task-card h-100 p-3"><div class="card-body p-0"><div class="icon-box bg-primary bg-opacity-10 text-primary"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="task27">Task 26 Function Param</h6><a href="task27.html" class="btn btn-sm btn-outline-primary w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      
+      <div class="col"><div class="card task-card h-100 p-3 border-danger"><div class="card-body p-0"><div class="icon-box bg-danger bg-opacity-10 text-danger"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="task27 lat9">Task 27 Function Case Study 2</h6><a href="task27 lat9.html" class="btn btn-sm btn-outline-danger w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      
+      <div class="col"><div class="card task-card h-100 p-3"><div class="card-body p-0"><div class="icon-box bg-primary bg-opacity-10 text-primary"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="task28">Task 28 Function Expression</h6><a href="task28.html" class="btn btn-sm btn-outline-primary w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      
+      <div class="col"><div class="card task-card h-100 p-3 border-danger"><div class="card-body p-0"><div class="icon-box bg-danger bg-opacity-10 text-danger"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="task30 lat10">Task 30 Array Case Study</h6><a href="task30 lat10.html" class="btn btn-sm btn-outline-danger w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      
+      <div class="col"><div class="card task-card h-100 p-3"><div class="card-body p-0"><div class="icon-box bg-primary bg-opacity-10 text-primary"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="task31">Task 31 Array Join()</h6><a href="task31.html" class="btn btn-sm btn-outline-primary w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      <div class="col"><div class="card task-card h-100 p-3"><div class="card-body p-0"><div class="icon-box bg-primary bg-opacity-10 text-primary"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="task31 lagi">Task 31 Array Join()</h6><a href="task31 lagi.html" class="btn btn-sm btn-outline-primary w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      <div class="col"><div class="card task-card h-100 p-3"><div class="card-body p-0"><div class="icon-box bg-primary bg-opacity-10 text-primary"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="task32">Task 32 Array ForEach()</h6><a href="task32.html" class="btn btn-sm btn-outline-primary w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      
+      <div class="col"><div class="card task-card h-100 p-3 border-danger"><div class="card-body p-0"><div class="icon-box bg-danger bg-opacity-10 text-danger"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="task33 lat11">Task 33 Array ForEach() Case Study</h6><a href="task33 lat11.html" class="btn btn-sm btn-outline-danger w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      
+      <div class="col"><div class="card task-card h-100 p-3"><div class="card-body p-0"><div class="icon-box bg-primary bg-opacity-10 text-primary"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="task34">Task 34 Array Map</h6><a href="task34.html" class="btn btn-sm btn-outline-primary w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      
+      <div class="col"><div class="card task-card h-100 p-3 border-danger"><div class="card-body p-0"><div class="icon-box bg-danger bg-opacity-10 text-danger"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="task35 lat12">Task 35 Array Map Case Study</h6><a href="task35 lat12.html" class="btn btn-sm btn-outline-danger w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      
+      <div class="col"><div class="card task-card h-100 p-3"><div class="card-body p-0"><div class="icon-box bg-primary bg-opacity-10 text-primary"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="task36">Task 36 JS Object</h6><a href="task36.html" class="btn btn-sm btn-outline-primary w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      <div class="col"><div class="card task-card h-100 p-3"><div class="card-body p-0"><div class="icon-box bg-primary bg-opacity-10 text-primary"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="task36 juga">Task 36 JS Object</h6><a href="task36 juga.html" class="btn btn-sm btn-outline-primary w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      
+      <div class="col"><div class="card task-card h-100 p-3 border-danger"><div class="card-body p-0"><div class="icon-box bg-danger bg-opacity-10 text-danger"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="task36-37">Task 36 JS Object Case Study</h6><a href="task36-37.html" class="btn btn-sm btn-outline-danger w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      
+      <div class="col"><div class="card task-card h-100 p-3"><div class="card-body p-0"><div class="icon-box bg-primary bg-opacity-10 text-primary"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="task37">Task 37. JS DOM Basic</h6><a href="task37.html" class="btn btn-sm btn-outline-primary w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      
+      <div class="col"><div class="card task-card h-100 p-3 border-danger"><div class="card-body p-0"><div class="icon-box bg-danger bg-opacity-10 text-danger"><i class="bi bi-file-earmark-code fs-5"></i></div><h6 class="card-title fw-bold" title="task38 lat13">Task 38 JS DOM Case Study</h6><a href="task38 lat13.html" class="btn btn-sm btn-outline-danger w-100 mt-2 stretched-link">Buka File</a></div></div></div>
+      </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

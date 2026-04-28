@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Javascript</title>
+    </head>
+    <body>
+        <script type="text/javascript">
+            for(var counter = 1; counter <= 3; counter++){
+                var random_value;
+                random_value = Math.floor(Math.random() * 3) + 1;
+                console.log(random_value);
+                if (random_value == 1){
+                    console.log("gunting");
+                } else if (random_value == 2){
+                    console.log("kertas");
+                } else if (random_value == 3){
+                    console.log("batu");
+                }
+                var input = prompt("Masukkan pilihan: 1. Gunting, 2. Kertas, 3. Batu");
+                if (random_value == input){
+                    console.log("Seri");
+                } else if ((random_value == 1 && input == 2) || (random_value == 2 && input == 3) || (random_value == 3 && input == 1)){
+                    console.log("Anda menang");
+                } else {
+                    console.log("Anda kalah");
+                }
+            }
+        </script>
+    </body>
+</html>
